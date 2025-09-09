@@ -1,0 +1,11 @@
+Fixed: 
+
+start and end issue(done) 
+same value for start and end point issue
+
+Working on it:
+
+
+1.negative number 
+2.decimal point 
+3.arithmetic operations(add , subtract, multiply, division)
